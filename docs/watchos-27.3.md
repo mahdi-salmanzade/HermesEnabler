@@ -248,7 +248,7 @@ restarts. With the iPhone connected to a Mac (cable or paired Wi-Fi):
    ```
 
    Use the identifier shown in parentheses next to your iPhone, e.g.
-   `00008150-0004490C3652401C`.
+   `<iPhone-UDID>`.
 2. From the repository root, run:
 
    ```sh
